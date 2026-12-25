@@ -1,3 +1,4 @@
+CREATA DATABASE restaurant_db;
 USE restaurant_db;
 CREATE TABLE  if not EXISTS category(
     Category_id int PRIMARY key,
